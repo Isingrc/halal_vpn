@@ -1,5 +1,5 @@
 # BLACK SERVERS
-# Updated: 2026-12-17 15:32 UTC
+# Updated: 2026-12-17 19:55 UTC
 # Total: 55 servers
 
 vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?encryption=none&type=xhttp&security=tls&sni=es1.efv.me&fp=chrome&path=/api/v2/upload/3fbb8f8682ada65ff65a0ae3&mode=stream-one#🌐 XX Black #1
@@ -54,6 +54,6 @@ vless://e21179eb-07f0-4ca9-85ad-85abb02f5275@f0d6a8t.fi11.hopnode.icu:443?flow=x
 vless://e21179eb-07f0-4ca9-85ad-85abb02f5275@f0d6a8t.fi11.hopnode.icu:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=f0d6a8t.fi11.hopnode.icu&pbk=pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs&sid=e4df9a46ae4246b7&fp=firefox#🇫🇮 FI Black #50
 vless://f8d52ece-fad4-478d-875d-df6eed3befa7@kx7.pythonmakemigreat.wiki:8443?encryption=none&type=xhttp&security=reality&sni=cdn.study.golangwikito.cfd&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&sid=40a4b9403abe554c&fp=ios&spx=/&path=/&mode=packet-up&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D#🇫🇮 FI Black #51
 vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?type=xhttp&security=reality&encryption=none&sni=cdn.study.golangwikito.cfd&path=%2F&fp=ios&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&mode=packet-up&extra=%7B%0A%20%20%22xPaddingBytes%22%3A%20%22100-500%22%2C%0A%20%20%22scMaxEachPostBytes%22%3A%20%22500000-1000000%22%2C%0A%20%20%22scMinPostsIntervalMs%22%3A%20%2220-40%22%2C%0A%20%20%22scMaxBufferedPosts%22%3A%2010%2C%0A%20%20%22xmux%22%3A%20%7B%0A%20%20%20%20%22maxConnections%22%3A%20%223%22%0A%20%20%7D%0A%7D#🇫🇮 FI Black #52
-vless://67228734-b4a5-4cf2-993a-d8f4b2d2fff4@104.21.42.157:443?type=xhttp&security=tls&fp=chrome&sni=b1.j-7.de5.net&path=/qushTEG9wvrns80TjdM5D57&host=b1.j-7.de5.net&mode=auto#🇨🇦 CA Black #53
+vless://67228734-b4a5-4cf2-993a-d8f4b2d2fff4@172.67.206.150:443?type=xhttp&security=tls&path=/qushTEG9wvrns80TjdM5D57&sni=b1.j-7.de5.net&fp=chrome#🇨🇦 CA Black #53
 vless://67228734-b4a5-4cf2-993a-d8f4b2d2fff4@104.21.42.157:443?encryption=none&security=tls&sni=b1.j-7.de5.net&fp=chrome&alpn=h2&type=xhttp&host=b1.j-7.de5.net&path=/qushTEG9wvrns80TjdM5D57&mode=auto&insecure=0#🇨🇦 CA Black #54
-vless://67228734-b4a5-4cf2-993a-d8f4b2d2fff4@172.67.206.150:443?type=xhttp&security=tls&path=/qushTEG9wvrns80TjdM5D57&sni=b1.j-7.de5.net&fp=chrome#🇨🇦 CA Black #55
+vless://67228734-b4a5-4cf2-993a-d8f4b2d2fff4@104.21.42.157:443?type=xhttp&security=tls&fp=chrome&sni=b1.j-7.de5.net&path=/qushTEG9wvrns80TjdM5D57&host=b1.j-7.de5.net&mode=auto#🇨🇦 CA Black #55

@@ -1,14 +1,5 @@
 # WHITE SERVERS
-# Updated: 2026-12-23 17:32 UTC
-# Total: 10 servers
+# Updated: 2026-12-23 22:07 UTC
+# Total: 0 servers
 
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=android#🌐 XX White #1
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=chrome#🌐 XX White #2
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=firefox#🌐 XX White #3
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=ios#🌐 XX White #4
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?type=grpc&security=tls&sni=renderer-bridge-1-707.mirra.now&mode=gun&serviceName=VideoRenderer&fp=qq#🌐 XX White #5
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=edge#🇳🇱 NL White #6
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=safari#🇳🇱 NL White #7
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=android#🇳🇱 NL White #8
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=chrome#🇳🇱 NL White #9
-vless://f0797a52-285f-4ef0-98fe-4f24da9cd2d4@renderer-bridge-1-707.mirra.now:443?sni=renderer-bridge-1-707.mirra.now&alpn=h2&type=grpc&serviceName=VideoRenderer&security=tls&fp=ios#🇳🇱 NL White #10
+

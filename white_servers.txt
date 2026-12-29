@@ -1,26 +1,6 @@
 # WHITE SERVERS
-# Updated: 2026-12-29 11:27 UTC
-# Total: 22 servers
+# Updated: 2026-12-29 18:59 UTC
+# Total: 2 servers
 
-vless://cc762291-9400-426b-893d-c946555e8686@45.12.19.163:8443?security=tls&sni=veylr.org&alpn=http%2F1.1&type=ws&host=veylr.org&path=%2Fapi%2Fv2%2Fevents&fp=android#🇳🇱 NL White #1
-vless://cc762291-9400-426b-893d-c946555e8686@45.12.19.163:8443?security=tls&sni=veylr.org&alpn=http%2F1.1&type=ws&host=veylr.org&path=%2Fapi%2Fv2%2Fevents&fp=safari#🇳🇱 NL White #2
-vless://cc762291-9400-426b-893d-c946555e8686@45.12.19.163:8443?security=tls&sni=veylr.org&alpn=http%2F1.1&type=ws&host=veylr.org&path=%2Fapi%2Fv2%2Fevents&fp=chrome#🇳🇱 NL White #3
-vless://cc762291-9400-426b-893d-c946555e8686@45.12.19.163:8443?security=tls&sni=veylr.org&alpn=http%2F1.1&type=ws&host=veylr.org&path=%2Fapi%2Fv2%2Fevents&fp=firefox#🇳🇱 NL White #4
-vless://cc762291-9400-426b-893d-c946555e8686@45.12.19.163:8443?security=tls&sni=veylr.org&alpn=http%2F1.1&type=ws&host=veylr.org&path=%2Fapi%2Fv2%2Fevents&fp=qq#🇳🇱 NL White #5
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?type=xhttp&security=tls&sni=a96fc085.ferrin.uk&host=a96fc085.ferrin.uk&mode=auto&fp=qq#🇳🇱 NL White #6
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?type=xhttp&security=tls&sni=a96fc085.ferrin.uk&host=a96fc085.ferrin.uk&mode=auto&fp=safari#🇳🇱 NL White #7
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?security=tls&sni=a96fc085.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&encryption=none&fp=safari#🇳🇱 NL White #8
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?type=xhttp&security=tls&sni=a96fc085.ferrin.uk&host=a96fc085.ferrin.uk&mode=auto&fp=android#🇳🇱 NL White #9
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?type=xhttp&security=tls&sni=a96fc085.ferrin.uk&host=a96fc085.ferrin.uk&mode=auto&fp=edge#🇳🇱 NL White #10
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?type=xhttp&security=tls&sni=a96fc085.ferrin.uk&host=a96fc085.ferrin.uk&mode=auto&fp=chrome#🇳🇱 NL White #11
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?security=tls&sni=a96fc085.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&encryption=none&fp=ios#🇳🇱 NL White #12
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?encryption=none&security=tls&sni=a96fc085.ferrin.uk&alpn=h2&type=xhttp&path=%2F&host=a96fc085.ferrin.uk&mode=auto&fp=ios#🇳🇱 NL White #13
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?security=tls&sni=a96fc085.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&encryption=none&fp=edge#🇳🇱 NL White #14
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?encryption=none&security=tls&sni=a96fc085.ferrin.uk&alpn=h2&type=xhttp&path=%2F&host=a96fc085.ferrin.uk&mode=auto&fp=android#🇳🇱 NL White #15
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?encryption=none&security=tls&sni=a96fc085.ferrin.uk&alpn=h2&type=xhttp&path=%2F&host=a96fc085.ferrin.uk&mode=auto&fp=qq#🇳🇱 NL White #16
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?security=tls&sni=a96fc085.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&encryption=none&fp=android#🇳🇱 NL White #17
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?type=xhttp&security=tls&sni=a96fc085.ferrin.uk&host=a96fc085.ferrin.uk&mode=auto&fp=firefox#🇳🇱 NL White #18
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?security=tls&sni=a96fc085.ferrin.uk&alpn=h2&type=xhttp&path=%2F&mode=auto&encryption=none&fp=firefox#🇳🇱 NL White #19
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?encryption=none&security=tls&sni=a96fc085.ferrin.uk&alpn=h2&type=xhttp&path=%2F&host=a96fc085.ferrin.uk&mode=auto&fp=chrome#🇳🇱 NL White #20
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?encryption=none&security=tls&sni=a96fc085.ferrin.uk&alpn=h2&type=xhttp&path=%2F&host=a96fc085.ferrin.uk&mode=auto&fp=safari#🇳🇱 NL White #21
-vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?encryption=none&security=tls&sni=a96fc085.ferrin.uk&alpn=h2&type=xhttp&path=%2F&host=a96fc085.ferrin.uk&mode=auto&fp=firefox#🇳🇱 NL White #22
+vless://cacf23fd-33ba-47f7-ad31-15dfd6d64ae7@185.130.115.122:443?security=tls&encryption=none&type=tcp&sni=ru.reddotcorp.org&fp=qq#🇷🇺 RU White #1
+vless://cacf23fd-33ba-47f7-ad31-15dfd6d64ae7@185.130.115.122:443?security=tls&encryption=none&type=tcp&sni=ru.reddotcorp.org&fp=ios#🇷🇺 RU White #2

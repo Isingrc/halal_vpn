@@ -1,23 +1,14 @@
 # WHITE SERVERS
-# Updated: 2026-12-30 14:44 UTC
-# Total: 19 servers
+# Updated: 2026-12-30 20:55 UTC
+# Total: 10 servers
 
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?alpn=h2&encryption=none&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc&fp=firefox#🇪🇸 ES White #1
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?encryption=none&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc&fp=ios#🇪🇸 ES White #2
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?encryption=none&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc&fp=safari#🇪🇸 ES White #3
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?encryption=none&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc&fp=edge#🇪🇸 ES White #4
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?alpn=h2&encryption=none&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc&fp=chrome#🇪🇸 ES White #5
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?encryption=none&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc&fp=firefox#🇪🇸 ES White #6
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?encryption=none&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc&fp=qq#🇪🇸 ES White #7
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?alpn=h2&encryption=none&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc&fp=android#🇪🇸 ES White #8
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?alpn=h2&encryption=none&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc&fp=safari#🇪🇸 ES White #9
-vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?alpn=h2&encryption=none&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc&fp=edge#🇪🇸 ES White #10
-vless://b861eb48-3d30-45d9-8466-25b1ae5cafc8@176.12.64.26:443?encryption=none&security=tls&sni=d.acc-msk-02.antiope.link&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2Fapi%2Fv2%2Flive&host=d.acc-msk-02.antiope.link&mode=stream-one&fp=ios#🇳🇱 NL White #11
-vless://b861eb48-3d30-45d9-8466-25b1ae5cafc8@176.12.64.26:443?encryption=none&security=tls&sni=d.acc-msk-02.antiope.link&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2Fapi%2Fv2%2Flive&host=d.acc-msk-02.antiope.link&mode=stream-one&fp=safari#🇳🇱 NL White #12
-vless://b861eb48-3d30-45d9-8466-25b1ae5cafc8@176.12.64.26:443?encryption=none&security=tls&sni=d.acc-msk-02.antiope.link&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2Fapi%2Fv2%2Flive&host=d.acc-msk-02.antiope.link&mode=stream-one&fp=qq#🇳🇱 NL White #13
-vless://f1dbff03-6b63-47aa-b7e9-9722beb5d9c6@195.80.51.219:443/?type=tcp&encryption=none&flow=&sni=195.80.51.219&security=reality&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&fp=edge#🇳🇱 NL White #14
-vless://f1dbff03-6b63-47aa-b7e9-9722beb5d9c6@195.80.51.219:443/?type=tcp&encryption=none&flow=&sni=195.80.51.219&security=reality&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&fp=ios#🇳🇱 NL White #15
-vless://f1dbff03-6b63-47aa-b7e9-9722beb5d9c6@195.80.51.219:443/?type=tcp&encryption=none&flow=&sni=195.80.51.219&security=reality&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&fp=android#🇳🇱 NL White #16
-vless://f1dbff03-6b63-47aa-b7e9-9722beb5d9c6@195.80.51.219:443/?type=tcp&encryption=none&flow=&sni=195.80.51.219&security=reality&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&fp=safari#🇳🇱 NL White #17
-vless://b861eb48-3d30-45d9-8466-25b1ae5cafc8@176.12.64.26:443?encryption=none&security=tls&sni=d.acc-msk-02.antiope.link&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2Fapi%2Fv2%2Flive&host=d.acc-msk-02.antiope.link&mode=stream-one&fp=firefox#🇳🇱 NL White #18
-vless://b861eb48-3d30-45d9-8466-25b1ae5cafc8@176.12.64.26:443?encryption=none&security=tls&sni=d.acc-msk-02.antiope.link&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2Fapi%2Fv2%2Flive&host=d.acc-msk-02.antiope.link&mode=stream-one&fp=android#🇳🇱 NL White #19
+vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@31.177.111.141:443?security=tls&type=ws&sni=31.177.111.141&path=%2Fservice%2Fevents%2F404a24ab3a2c%2F&host=31.177.111.141&fp=chrome#🌐 XX White #1
+vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@31.177.111.141:443?security=tls&type=ws&sni=31.177.111.141&path=%2Fservice%2Fevents%2F404a24ab3a2c%2F&host=31.177.111.141&fp=firefox#🌐 XX White #2
+vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@31.177.111.141:443?security=tls&type=ws&sni=31.177.111.141&path=%2Fservice%2Fevents%2F404a24ab3a2c%2F&host=31.177.111.141&fp=qq#🌐 XX White #3
+vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@31.177.111.141:443?security=tls&type=ws&sni=31.177.111.141&path=%2Fservice%2Fevents%2F404a24ab3a2c%2F&host=31.177.111.141&fp=ios#🌐 XX White #4
+vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?encryption=none&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc&fp=safari#🇪🇸 ES White #5
+vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@31.177.111.141:443?security=tls&type=ws&sni=31.177.111.141&path=%2Fservice%2Fevents%2F404a24ab3a2c%2F&host=31.177.111.141&fp=android#🌐 XX White #6
+vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?encryption=none&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc&fp=edge#🇪🇸 ES White #7
+vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?encryption=none&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc&fp=firefox#🇪🇸 ES White #8
+vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?encryption=none&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc&fp=qq#🇪🇸 ES White #9
+vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?encryption=none&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc&fp=ios#🇪🇸 ES White #10

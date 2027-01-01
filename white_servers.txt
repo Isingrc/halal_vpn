@@ -1,9 +1,5 @@
 # WHITE SERVERS
-# Updated: 2027-01-01 18:18 UTC
-# Total: 5 servers
+# Updated: 2027-01-01 23:51 UTC
+# Total: 0 servers
 
-vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=tcp&fp=android#🇵🇱 PL White #1
-vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=tcp&fp=chrome#🇵🇱 PL White #2
-vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=tcp&fp=edge#🇵🇱 PL White #3
-vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=tcp&fp=firefox#🇵🇱 PL White #4
-vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=tcp&fp=qq#🇵🇱 PL White #5
+

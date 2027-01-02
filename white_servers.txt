@@ -1,5 +1,11 @@
 # WHITE SERVERS
-# Updated: 2027-01-01 23:51 UTC
-# Total: 0 servers
+# Updated: 2027-01-02 04:29 UTC
+# Total: 7 servers
 
-
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=edge#🇷🇺 RU White #1
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=chrome#🇷🇺 RU White #2
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=firefox#🇷🇺 RU White #3
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=ios#🇷🇺 RU White #4
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=qq#🇷🇺 RU White #5
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=safari#🇷🇺 RU White #6
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=android#🇷🇺 RU White #7
